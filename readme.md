@@ -1,6 +1,6 @@
 
 
-# 🚀 Discord Server Tracker (Professional Edition)
+# 🚀 Discord Server Tracker
 
 A high-performance, modular Discord bot built with **Discord.js v14** to track, rank, and categorize servers automatically based on their member count. This bot supports both **SQLite** and **MySQL** and features an automated distribution system for server channels.
 
@@ -30,8 +30,8 @@ A high-performance, modular Discord bot built with **Discord.js v14** to track, 
 Open your terminal/CMD and run:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone [https://github.com/your-username/your-repo-name.git](https://github.com/minerbomb/Discord-Tracker-Bot.git)
+cd Discord-Tracker-Bot
 npm install
 
 ```
