@@ -30,7 +30,7 @@ A high-performance, modular Discord bot built with **Discord.js v14** to track, 
 Open your terminal/CMD and run:
 
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/minerbomb/Discord-Tracker-Bot.git)
+git clone https://github.com/minerbomb/Discord-Tracker-Bot.git
 cd Discord-Tracker-Bot
 npm install
 
