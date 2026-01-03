@@ -1,0 +1,12 @@
+{
+  "prefix": "!",
+  "ownerIds": ["732597724289171526", "SECOND_OWNER_ID"],
+  "mainGuildId": "1354423511577530399",
+  "panelChannelId": "1456677861766467686",
+  "updateIntervalMinutes": 30,
+  "embedColor": "#0099ff",
+  "channelNameTemplate": "{name}-{members}",
+  "minMemberCount": 100, 
+  "partnerCategoryIds": ["1456684784574005463"],
+  "regularCategoryIds": ["1456680858768506911", "1456680897314164829"]
+}
